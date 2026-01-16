@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="icon" type="image/x-icon" href="posto.png">
+    <title>Posto Sander</title>
+<link rel="stylesheet" href="posto.css">
+</head>
+
+<body>
+    <h1>Sander</h1>
+    <img src="./posto.png">
+<div class="container-text-align">
+<div class="linha-litros">
+<label for="litros" 
+class = "label-litros">Litros</label>
+
+<input type="number" id="litros" oninput="limparResultado()">
+
+<button onclick="calcular()">Calcular</button>
+</div>
+<label>
+<div class="radio container">
+<input type="radio" 
+name="combustivel" value="alcool">
+Alcool
+ </label>
+<input type="radio" name="combustivel" value="gasolina" onchange="limparResultado()">
+<label>Gasolina</label>
+<br> 
+<p id="resultado">Valor R$ 0,00</p>
+</div>
+    <script src="posto.js" defer></script>
+</body>
+</html>
